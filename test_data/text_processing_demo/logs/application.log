@@ -1,0 +1,7 @@
+2026-12-09 10:00:00 INFO User login alice
+2026-12-09 10:05:00 INFO User login bob
+2026-12-09 10:10:00 ERROR Payment processing failed
+2026-12-09 10:15:00 INFO User logout alice
+2026-12-09 10:20:00 WARNING API response slow
+2026-12-09 10:10:00 ERROR Payment processing failed
+2026-12-09 10:30:00 INFO User login sara

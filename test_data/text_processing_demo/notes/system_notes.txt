@@ -1,0 +1,4 @@
+Linux is an open-source operating system kernel.
+Ubuntu is a Linux distribution.
+Log files help administrators troubleshoot system problems.
+Bash scripts automate repetitive tasks.

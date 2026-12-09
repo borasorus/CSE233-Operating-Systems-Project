@@ -1,0 +1,55 @@
+======================================
+       TEXT PROCESSING REPORT
+======================================
+
+1. FIND FILES BY EXTENSION
+/home/ahmedlinux/OS_Project/test_data/text_processing_demo/logs/application.log
+/home/ahmedlinux/OS_Project/test_data/text_processing_demo/logs/server.log
+
+2. FIND FILE BY NAME
+/home/ahmedlinux/OS_Project/test_data/text_processing_demo/logs/server.log
+
+3. SEARCH ERRORS AND WARNINGS
+/home/ahmedlinux/OS_Project/test_data/text_processing_demo/logs/application.log:3:2026-12-09 10:10:00 ERROR Payment processing failed
+/home/ahmedlinux/OS_Project/test_data/text_processing_demo/logs/application.log:5:2026-12-09 10:20:00 WARNING API response slow
+/home/ahmedlinux/OS_Project/test_data/text_processing_demo/logs/application.log:6:2026-12-09 10:10:00 ERROR Payment processing failed
+/home/ahmedlinux/OS_Project/test_data/text_processing_demo/logs/server.log:2:2026-12-09 09:05:00 WARNING High memory usage
+/home/ahmedlinux/OS_Project/test_data/text_processing_demo/logs/server.log:3:2026-12-09 09:10:00 ERROR Database connection failed
+/home/ahmedlinux/OS_Project/test_data/text_processing_demo/logs/server.log:5:2026-12-09 09:10:00 ERROR Database connection failed
+/home/ahmedlinux/OS_Project/test_data/text_processing_demo/logs/server.log:7:2026-12-09 09:20:00 WARNING Disk space low
+
+4. FIRST THREE LINES
+2026-12-09 09:00:00 INFO Server started
+2026-12-09 09:05:00 WARNING High memory usage
+2026-12-09 09:10:00 ERROR Database connection failed
+
+5. LAST THREE LINES
+2026-12-09 09:15:00 INFO Database connection restored
+2026-12-09 09:20:00 WARNING Disk space low
+2026-12-09 09:25:00 INFO Backup completed
+
+6. SORT AND COUNT DUPLICATE LINES
+      1 2026-12-09 09:00:00 INFO Server started
+      1 2026-12-09 09:05:00 WARNING High memory usage
+      2 2026-12-09 09:10:00 ERROR Database connection failed
+      1 2026-12-09 09:11:00 INFO Retrying database connection
+      1 2026-12-09 09:15:00 INFO Database connection restored
+      1 2026-12-09 09:20:00 WARNING Disk space low
+      1 2026-12-09 09:25:00 INFO Backup completed
+
+7. COUNT LINES, WORDS AND BYTES
+  8  46 385 /home/ahmedlinux/OS_Project/test_data/text_processing_demo/logs/server.log
+  7  42 316 /home/ahmedlinux/OS_Project/test_data/text_processing_demo/logs/application.log
+ 15  88 701 total
+
+8. PIPELINE: COUNT ERROR LINES
+4
+
+9. SEARCH SUMMARY
+Total log files: 2
+Files containing errors: 2
+Total error lines: 4
+
+======================================
+       REPORT COMPLETED
+======================================

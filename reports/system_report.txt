@@ -1,0 +1,41 @@
+======================================
+       SYSTEM INFORMATION REPORT
+======================================
+
+1. CURRENT USER
+ahmedlinux
+
+2. DATE AND TIME
+Wed Dec  9 02:27:00 PM UTC 2026
+
+3. HOSTNAME
+FirstLinux
+
+4. CURRENT WORKING DIRECTORY
+/home/ahmedlinux/OS_Project
+
+5. DISK USAGE
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/sda2        30G  7.1G   21G  26% /
+
+6. MEMORY USAGE
+               total        used        free      shared  buff/cache   available
+Mem:           3.3Gi       1.4Gi       488Mi        27Mi       1.7Gi       1.9Gi
+Swap:             0B          0B          0B
+
+7. RUNNING PROCESSES
+    PID    PPID USER     STAT %CPU %MEM COMMAND
+  11771    3429 ahmedli+ SNl   7.6  0.8 localsearch-ext
+   3067    2720 ahmedli+ Ssl   3.1 12.9 gnome-shell
+   4138    2720 ahmedli+ Sl    1.5 11.6 ptyxis
+  11397       2 root     I     0.1  0.0 kworker/u16:1-events_unbound
+  10580       2 root     I     0.1  0.0 kworker/u16:2-events_unbound
+   3422    3200 ahmedli+ Sl    0.1  1.0 ibus-extension-
+   4973       2 root     I     0.0  0.0 kworker/u16:0-flush-8:0
+      1       0 root     Ss    0.0  0.4 systemd
+   3200    2720 ahmedli+ Ssl   0.0  0.3 ibus-daemon
+   9920    3067 ahmedli+ Sl    0.0  2.1 gjs
+
+======================================
+       REPORT COMPLETED
+======================================
