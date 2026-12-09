@@ -9,8 +9,8 @@
 
 | Team member | Student ID |
 |---|---|
-| Ahmed Sakr | 224101655 |
-| Shehab Shokr | 224101660 |
+| Ahmed Walid Sakr | 224101655 |
+| Shehab Mahmoud Shokr | 224101660 |
 
 **Submission date:** 14/12/2026
 
