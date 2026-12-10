@@ -233,7 +233,9 @@ Shehab's contribution
 
 The resolved file was committed and pushed to GitHub.
 
-Final commit: cc54dc3.
+Conflict-resolution commit: cc54dc3.
+
+Team member name corrections were committed in b6ca6f6.
 
 The final working tree was verified as clean.
 
@@ -255,22 +257,28 @@ The final working tree was verified as clean.
 
 # 8. Screenshots and Evidence
 
-Actual screenshots will be saved in the evidence directory.
+The project execution screenshots are stored in the `evidence/` directory
+and uploaded to the project's GitHub repository.
 
-Required evidence:
-1. Ubuntu development environment.
-2. File management execution.
-3. Text processing report.
-4. Permissions and user/group administration.
-5. System information report.
-6. Backup and restoration.
-7. Interactive system manager.
-8. Five programming-language executions.
-9. Git status and commit history.
-10. Shehab's cloned repository.
-11. Feature branches and merge history.
-12. Actual merge conflict.
-13. Conflict resolution and final clean status.
+| Evidence file | Description |
+|---|---|
+| 01_project_directory_structure.png | Project directory structure |
+| 02_bash_syntax_audit.png | Bash syntax verification |
+| 03_file_management.png | Directory and file management |
+| 04_text_processing.png | Searching and text processing |
+| 05_permissions_and_access_checks.png | File permissions and access checks |
+| 06_user_and_group_management.png | User and group administration |
+| 07_system_information_report.png | System information report |
+| 08_backup_and_restore.png | Backup and restoration |
+| 09_linux_system_manager_menu.png | Interactive system manager menu |
+| 10_manager_view_project_reports.png | Viewing project reports |
+| 11_manager_safe_cleanup.png | Safe cleanup operation |
+| 12_manager_input_validation_and_exit.png | Input validation and menu exit |
+| 13_five_programming_languages.png | Execution of the five programming examples |
+| 14_git_branches_and_commit_history.png | Git branches and commit history |
+| 15_final_clean_git_status.png | Final clean Git status |
+
+The `evidence/README.md` file provides an index of the submitted evidence.
 
 # 9. AI-Use Declaration
 
